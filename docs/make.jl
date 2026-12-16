@@ -1,5 +1,6 @@
 using EconomicScenarioGenerators
 using Documenter
+using DocumenterCodeBlocks
 
 DocMeta.setdocmeta!(EconomicScenarioGenerators, :DocTestSetup, :(using EconomicScenarioGenerators); recursive=true)
 
@@ -17,6 +18,7 @@ makedocs(;
         "Home" => "index.md",
         "API" => "API.md"
     ],
+    plugins=[CodeBlocks()],
 )
 
 deploydocs(;
